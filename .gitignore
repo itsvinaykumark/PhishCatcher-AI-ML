@@ -1,0 +1,235 @@
+# PhishCatcher .gitignore
+# Python Project for Client-Side Phishing Detection
+
+# ================================
+# Python Specific
+# ================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ================================
+# Virtual Environments
+# ================================
+# Python virtual environments
+phvenv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.env
+
+# Conda environments
+.conda/
+
+# ================================
+# Machine Learning Specific
+# ================================
+# Trained Models
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+
+# TensorFlow specific
+*.tfrecord
+*.tf
+
+# Dataset files (often large)
+*.csv
+*.json
+*.txt
+*.tsv
+*.parquet
+!requirements.txt
+!README.txt
+
+# Raw datasets directory
+data/raw/
+data/processed/
+data/temp/
+datasets/
+
+# Feature extraction outputs
+features/
+extracted_features/
+
+# Training logs and outputs
+logs/
+training_logs/
+tensorboard_logs/
+wandb/
+mlruns/
+
+# ================================
+# Development Tools
+# ================================
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ================================
+# Browser Extension Specific
+# ================================
+# Extension packaging
+*.crx
+*.xpi
+extension/build/
+extension/dist/
+
+# Node.js dependencies (if using)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================================
+# Documentation and Reports
+# ================================
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# ================================
+# Configuration and Secrets
+# ================================
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API keys and secrets
+secrets/
+*.key
+*.pem
+config/secrets.py
+
+# ================================
+# Project Specific
+# ================================
+# PhishCatcher specific temp files
+temp/
+tmp/
+cache/
+screenshots/
+test_results/
+
+# Performance benchmarks
+benchmarks/
+performance_tests/
+
+# User data (privacy)
+user_data/
+browsing_history/
+whitelist_data/
+
+# Debug files
+debug/
+debug_logs/
+*.debug
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ================================
+# Academic/Research Specific
+# ================================
+# Research papers and drafts
+papers/
+drafts/
+*.docx
+*.pptx
+literature_review/
+
+# Experimental results
+experiments/
+results/
+analysis/
+
+# ================================
+# Web Scraping and Data Collection
+# ================================
+# PhishTank and OpenPhish downloads
+phishtank_*.json
+openphish_*.txt
+collected_urls/
+scraped_data/
+
+# Browser automation
+selenium_logs/
+webdriver_cache/ 
